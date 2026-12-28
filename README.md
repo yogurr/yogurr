@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Ye Jee Kim
 
-<!--
-**yogurr/yogurr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Student | AI & Software Development
 
-Here are some ideas to get you started:
+## Education
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Sungshin Women's University · AI
+- University of Vienna · Exchange Student (2026)
+
+## Projects
+
+| Project | Role |
+| --- | --- |
+| [야구한입](https://github.com/BaseBallBite/yagu-hanip) | Backend Development, Data Processing |
+| beFore | AI Evaluation, Policy Retrieval |
+| Travelog | Android Frontend Development |
+
+## Tech Stack
+
+- Languages: Python, C++, C, Kotlin
+- Backend: FastAPI, SQLite
+- Mobile: Android
+- Tools: Git, GitHub
